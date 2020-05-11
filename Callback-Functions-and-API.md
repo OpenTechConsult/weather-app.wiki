@@ -25,6 +25,27 @@ That function is passed as an argument to another function `setTimeout`
 
 And that callback function is executed after some event, here the event is 2 seconds passing (`2000` milliseconds)
 
-The event could be other things. It could be a database query finishes, it could be an http request comes back.
+The event could be other things. It could be a database query finishes, it could be an HTTP request comes back.
 
 Let's create an experiment with callback function by creating one of our own.  
+
+### use callback function feature to load data from Google geolocation API
+
+The request that we will be making to the google geolocation API can be simulated in a browser before we can use it in NODEJS.
+
+1. Open your favorite web browser
+2. type the following URL in the address bar `https://maps.googleapis.com/maps/api/geocode/json?address=3132%20HEALTH%20SCIENCES%20BLDG%20NORFOLK,%20VA%2023529`
+3. When you hit enter you get this JSON message displayed in the browser
+ ```json
+{
+    "error_message": "You must use an API key to authenticate each request to Google Maps Platform APIs. For 
+        additional information, please refer to http://g.co/dev/maps-no-account",
+    "results": [ ],
+    "status": "REQUEST_DENIED"
+}
+````
+This message signifies that you don't have a public API key. Take a minute and go this google address: [https://cloud.google.com/maps-platform#get-started](https://cloud.google.com/maps-platform#get-started) where you can create a Google API and Service account and obtain a public API key
+
+4. Go over and retype the  previous URL in the address bar but this time append your freshly obtain public key like this &key=<freshly obtained public key>
+
+
