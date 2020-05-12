@@ -52,7 +52,6 @@ This message signifies that you don't have a public API key. Take a minute and g
 5. When we submit the address by typing enter, we get a load of data back which displayed in the browser. The data displayed are in JSON format like the following. 
 
 ```json
-
 {
    "results" : [
       {
@@ -97,7 +96,8 @@ This message signifies that you don't have a public API key. Take a minute and g
 ````
 We recommend using JSONView chrome of firefox to have a nice formatted output of the JSON data.
 
-The JSON data returned has exactly what we need. We have an _address_component_ section in which we are not very interested in. We have a _formatted_address_ section that displays the address nicely. And then after we have the geometry section, which is the subject of our interest.
+The JSON data returned has exactly what we need. We have an _address_component_ section in which we are not very interested in. We have a _formatted_address_ section that displays the address nicely. And then after we have the geometry section, which is the subject of our interest. In the geometry section, we have the `location` subsection in which we find the `latitude` and `longitude` coordinate which we are going to use.
 
+The data returned by the Google Map API endpoint is JSON data. That means, we can transform the JSON data into a JavaScript object and start accessing its properties.
 
-
+To do this, we are going to exploit a third-party module called `request`. The request module allows us to make HTTP request inside of our application. We can visit that `request` module page by visiting its page at [https://www.npmjs.com/package/request](https://www.npmjs.com/package/request). Note that the request module is deprecated though.
