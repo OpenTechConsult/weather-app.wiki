@@ -46,6 +46,6 @@ The request that we will be making to the google geolocation API can be simulate
 ````
 This message signifies that you don't have a public API key. Take a minute and go this google address: [https://cloud.google.com/maps-platform#get-started](https://cloud.google.com/maps-platform#get-started) where you can create a Google API and Service account and obtain a public API key
 
-4. Go over and retype the  previous URL in the address bar but this time append your freshly obtain public key like this &key=<freshly obtained public key>
+4. Go over and retype the  previous URL in the address bar but this time append your freshly obtain public key like this &key=freshly-obtained-public-key
 
 
