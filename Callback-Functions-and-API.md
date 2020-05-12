@@ -95,8 +95,9 @@ This message signifies that you don't have a public API key. Take a minute and g
             }
          ]
 ````
+We recommend using JSONView chrome of firefox to have a nice formatted output of the JSON data.
 
-
+The JSON data returned has exactly what we need. We have an _address_component_ section in which we are not very interested in. We have a _formatted_address_ section that displays the address nicely. And then after we have the geometry section, which is the subject of our interest.
 
 
 
