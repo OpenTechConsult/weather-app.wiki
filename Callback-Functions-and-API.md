@@ -47,5 +47,56 @@ The request that we will be making to the google geolocation API can be simulate
 This message signifies that you don't have a public API key. Take a minute and go this google address: [https://cloud.google.com/maps-platform#get-started](https://cloud.google.com/maps-platform#get-started) where you can create a Google API and Service account and obtain a public API key
 
 4. Go over and retype the  previous URL in the address bar but this time append your freshly obtain public key like this &key=freshly-obtained-public-key
+   Notice that we can leave the space in the URL when typing it in the address bar. The browser will take care of converting spaces to their encoded characters. But inside of NodeJS, we will need to take care of that ourselves.
+
+5. When we submit the address by typing enter, we get a load of data back which displayed in the browser. The data displayed are in JSON format like the following. 
+
+```json
+
+{
+   "results" : [
+      {
+         "access_points" : [],
+         "address_components" : [
+            {
+               "long_name" : "4608",
+               "short_name" : "4608",
+               "types" : [ "street_number" ]
+            },
+            {
+               "long_name" : "Hampton Boulevard",
+               "short_name" : "Hampton Blvd",
+               "types" : [ "route" ]
+            },
+            {
+               "long_name" : "Highland Park",
+               "short_name" : "Highland Park",
+               "types" : [ "neighborhood", "political" ]
+            },
+            {
+               "long_name" : "Norfolk",
+               "short_name" : "Norfolk",
+               "types" : [ "locality", "political" ]
+            },
+            {
+               "long_name" : "Virginia",
+               "short_name" : "VA",
+               "types" : [ "administrative_area_level_1", "political" ]
+            },
+            {
+               "long_name" : "États-Unis",
+               "short_name" : "US",
+               "types" : [ "country", "political" ]
+            },
+            {
+               "long_name" : "23508",
+               "short_name" : "23508",
+               "types" : [ "postal_code" ]
+            }
+         ]
+````
+
+
+
 
 
